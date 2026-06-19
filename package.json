@@ -1,0 +1,33 @@
+{
+  "name": "data-qa-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest",
+    "build-index": "tsx src/indexer/build-index.ts",
+    "db:push": "drizzle-kit push",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40",
+    "@google-cloud/bigquery": "^7.9",
+    "dotenv": "^16.4",
+    "drizzle-orm": "^0.35",
+    "faiss-node": "^0.5.1",
+    "fastify": "^5.0",
+    "google-auth-library": "^9.14",
+    "pg": "^8.13",
+    "zod": "^3.23"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.11",
+    "drizzle-kit": "^0.30",
+    "tsx": "^4.19",
+    "typescript": "^5.6",
+    "vitest": "^2.1"
+  }
+}

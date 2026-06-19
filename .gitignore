@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/*.bin
+data/*.json
+.env
+.DS_Store
+/zendesk_api_client_php-master
+/hubspot-api-python-master
+/md_files

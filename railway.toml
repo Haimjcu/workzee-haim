@@ -1,0 +1,15 @@
+[build]
+builder = "dockerfile"
+  dockerfilePath = "Dockerfile"
+
+  [build.args]
+  VERTEX_AI_CREDENTIALS_JSON = "${{VERTEX_AI_CREDENTIALS_JSON}}"
+  VERTEX_AI_PROJECT_ID = "${{VERTEX_AI_PROJECT_ID}}"
+  GCP_LOCATION = "${{GCP_LOCATION}}"
+
+[deploy]
+healthcheckPath = "/health"
+healthcheckTimeout = 30
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 3
+requestTimeout = 180
